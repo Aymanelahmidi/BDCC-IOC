@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans>
+    <bean id="d" class="net.lahmidi.dao.DaoImpl"/>
+    <bean id="metier" class="net.lahmidi.metier.MetierImpl">
+        <property name="dao" ref="d"/>
+    </bean>
+</beans>
