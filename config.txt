@@ -1,0 +1,2 @@
+net.lahmidi.dao.DaoImpl
+net.lahmidi.metier.MetierImpl
